@@ -8,6 +8,7 @@
 	"12242284e25550cf": "ID: $1",
 	"3fa41fa5b9b644cc": "Objet aktualiséiert",
 	"421cfde56e9f0216": "Standardauteur",
+	"46ab8ca612505c68": "Verstanen! Merci, SendGrid!",
 	"473558393914486d": "E-Mailen",
 	"56636d608a8ca1cd": "Objet weisen",
 	"67a6ff10f1b93d11": "Reservéiert",
@@ -16,7 +17,9 @@
 	"875e271607d431fe": "Ugehaangene Fichier",
 	"aa6dbbd7bb8e0265": "Sidd Dir sécher, datt Dir dës E-Mail-Adress läsche wëllt?",
 	"b0ef5734b78bf764": "Keng Adress",
+	"b4656ad640e94f1f": "Verstanen! Merci, Postmark!",
 	"c870623712e09b6b": "Timberen",
 	"d08f88df745fa795": "#",
-	"e7e7ca0aaf293e63": "D'Adress „$1“ ass onbekannt."
+	"e7e7ca0aaf293e63": "D'Adress „$1“ ass onbekannt.",
+	"fee8e5df346c6ffa": "Verstanen! Merci, Mailgun!"
 }
