@@ -164,6 +164,7 @@
 	"ed547929b1e94a21": "Implicitna vidnost metode",
 	"ed96f849fb2fae7e": "Kratka skladnja za matrike (»[...]«) ni bila uvedena do PHP&nbsp;5.4, vendar ta kodna zbirka cilja na starejšo različico PHP-ja. Ta izraz lahko namesto tega prepišete z »array(...)«.",
 	"edde537663fa5afd": "Za nadaljevanje morate odpraviti te napake.",
+	"f219cc0614ae6860": "Razlog",
 	"f34fb6e3669dfd5b": "Opuščeno",
 	"f4de31b4d8301238": "Uporablja SimpleXML za zaznavo napak zapisa datotek XML.",
 	"f4f4473df8cb59f0": "Onemogočeno",
