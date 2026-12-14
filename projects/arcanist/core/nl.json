@@ -2416,7 +2416,7 @@
 	"eb112fe194b9331a": "AWS-verzoek mislukt",
 	"eb22640fb23195fa": "VOORVERTONING",
 	"eb5aa003b21da5de": "Onverwachte kopieerbron in $1, '$2'.",
-	"eb65a5968178f29e": "Met 'full', volledig opgemaakte melding weergeven (standaard). Met 'json', resultaten melden in JSON-formaat. Met 'ugly', lelijkere (maar efficiëntere) JSON-opmaak gebruiken. Met 'none', geen resultaten weergeven.",
+	"eb65a5968178f29e": "Met 'full' wordt een volledig opgemaakte melding weergegeven (standaard). Met 'json' worden resultaten gemeld in JSON-formaat. Met 'ugly' wordt een lelijkere (maar efficiëntere) JSON-opmaak gebruikt. Met 'fail' verschijnen alleen de resultaten van mislukte tests. Met 'none' worden geen resultaten weergeven.",
 	"eb795a2202063366": "`elseif`-gebruik",
 	"eb8498cd821c45fa": "Deze functie kan niet converteren vanuit de eenheid \"$1\".",
 	"eb9cdd8a215d3497": "Deze commit bevat de map '$1', maar het bevat een gewijzigd pad ('$2') dat NIET is opgenomen in de commit. Subversion kan deze handeling niet verwerken en zal het pad toch committen. U moet de werkkopiewijzigingen aan '$3' uitzoeken voordat u kunt doorgaan met de commit.",

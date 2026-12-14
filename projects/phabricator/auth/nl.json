@@ -272,7 +272,7 @@
 	"481aa6225adc0388": "Token verwacht om de OAuth-handshake te voltooien!",
 	"4824e489d353ae99": "Kan geen TLS-verbinding starten bij het verbinden met LDAP.",
 	"48d620de2d063b71": "De configuratie van de authenticatieprovider is vergrendeld en kan niet worden gewijzigd zonder ontgrendeling.",
-	"48ef41bef485604a": "TLS gebruiken",
+	"48ef41bef485604a": "StartTLS gebruiken",
 	"49179159921db611": "Factortype \"$1\" is onbekend. Gebruik `bin/auth list-factors` om een lijst van bekende factortypen te krijgen.",
 	"4a3baef3d85cea02": "Aanmelden ($1)",
 	"4a40922929c06527": "Deze stap overslaan",
