@@ -3,6 +3,7 @@
 		"authors": [
 			"Ajeje Brazorf",
 			"Derugon",
+			"GrandEscogriffe",
 			"Mahabarata",
 			"Thibaut120094",
 			"Verdy p",
@@ -48,6 +49,7 @@
 	"b230c79422fb6249": "Écriture des données ($1, $2) dans « $3 »...",
 	"b3fe571f349f4b42": "macédonien",
 	"b4f0d48e2f52605e": "Extraction des chaînes d’une bibliothèque attendue pour générer un fichier « $1 », mais un tel fichier n’existe pas !",
+	"b5c3e19bf3dc117f": "Pendjabi occidental",
 	"b919bad1a5bc00cd": "Nom du projet à exporter. Les fichiers exportés seront écrits dans « projects/ » en utilisant ce nom.",
 	"c435945f8f07345d": "Utilisé dans :",
 	"c732898ac3089782": "Chaînes en anglais",
